@@ -1,17 +1,17 @@
-import Sidebar from "../features/admin/components/Sidebar";
-import { NewTestPage } from "../features/admin/components/NewTestPage";
-import { UsersTable } from "../features/admin/components/UserTable";
+import { Sidebar, NewTestPage, UsersTable } from "../features/admin/components";
 import { useState } from "react";
 
 export const Dashboard = () => {
   const [questionpart, setQuestionpart] = useState<boolean>(false);
   return (
-    <div className="flex h-screen dark:bg-gray-900 relative">
+    <div className="flex h-screen bg-white relative overflow-hidden">
       <Sidebar
         setQuestionpart={setQuestionpart}
       />
 
-      {questionpart === true? <NewTestPage /> : <UsersTable />}
+      <div className="flex-1 overflow-hidden">
+        {questionpart === true? <NewTestPage /> : <UsersTable />}
+      </div>
     </div>
   );
 };

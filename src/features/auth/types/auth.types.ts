@@ -1,13 +1,11 @@
 export interface LoginDto {
-  email: string;
+  username: string;
   password: string;
 }
 
 export interface LoginResponse {
-  token: string;
-  user: {
-    id: string;
-    name: string;
-    email: string;
-  };
+  access_token: string;
+  expires_in: string;
+  refresh_token: string;
+  refresh_expires_in: string;
 }

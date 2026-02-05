@@ -93,10 +93,10 @@ export const ForgotPasswordForm = () => {
   // ================= OTP PAGE ===================
   if (success) {
     return (
-      <div className="flex  justify-center items-center h-screen bg-gray-100 dark:bg-gray-900">
-        <form className="flex flex-col gap-2 w-96 p-4 rounded  dark:text-gray-200">
+      <div className="flex  justify-center items-center h-screen bg-gray-100">
+        <form className="flex flex-col gap-2 w-96 p-4 rounded text-gray-900">
           <h2 className="text-2xl font-bold">Confirm Phone Number</h2>
-          <p className="text-gray-400 text-sm dark:text-gray-300">
+          <p className="text-gray-400 text-sm">
             Please enter the code sent to your phone number.
           </p>
 
@@ -116,7 +116,7 @@ export const ForgotPasswordForm = () => {
             </p>
           )}
 
-          <p className="text-gray-400 text-sm mt-2 text-center dark:text-gray-300">
+          <p className="text-gray-400 text-sm mt-2 text-center">
             {canResend ? (
               <button onClick={handleResend} className="text-red-500 underline">
                 Send new code
@@ -154,7 +154,7 @@ export const ForgotPasswordForm = () => {
               disabled={!otpCompleted || verifyLoading}
               className={`p-2 px-8 rounded-[9px] font-bold text-white transition ${
                 !otpCompleted || verifyLoading
-                  ? "bg-gray-200 dark:bg-gray-700 cursor-not-allowed"
+                  ? "bg-gray-200 cursor-not-allowed"
                   : "bg-red-500 hover:bg-red-600"
               }`}
             >
@@ -168,11 +168,11 @@ export const ForgotPasswordForm = () => {
 
   // ================= LOGIN PAGE ===================
   return (
-    <div className="flex justify-center items-center h-screen bg-gray-100 dark:bg-gray-900">
-      <form className="flex flex-col gap-2 w-96 p-4 rounded  dark:text-gray-200">
+    <div className="flex justify-center items-center h-screen bg-gray-100">
+      <form className="flex flex-col gap-2 w-96 p-4 rounded text-gray-900">
         <>
           <h2 className="text-2xl font-bold">Forgot Password</h2>
-          <p className="text-gray-700 text-sm dark:text-gray-300">
+          <p className="text-gray-700 text-sm">
             Enter your phone number and we'll send you a code to reset your
             password.
           </p>
@@ -187,9 +187,8 @@ export const ForgotPasswordForm = () => {
               setEmail(e.target.value);
               setError("");
             }}
-            className="border-2 border-gray-300 p-2 rounded-[9px] bg-white 
-                       focus:outline-none focus:ring-2 focus:ring-red-500 
-                       dark:bg-gray-700 dark:border-gray-600 dark:text-white"
+            className="border-2 border-gray-300 p-2 rounded-[9px] bg-white text-gray-900
+                       focus:outline-none focus:ring-2 focus:ring-red-500"
           />
 
           {error && <p className="text-red-500 text-[14px]">{error}</p>}
@@ -200,7 +199,7 @@ export const ForgotPasswordForm = () => {
             disabled={!email || loading}
             className={`mt-3 p-2 rounded-[9px] text-white font-bold ${
               !email || loading
-                ? "bg-gray-200 cursor-not-allowed dark:bg-gray-700"
+                ? "bg-gray-200 cursor-not-allowed"
                 : "bg-red-500 hover:bg-red-600"
             }`}
           >

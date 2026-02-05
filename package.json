@@ -10,19 +10,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@headlessui/react": "^2.2.9",
-    "@heroicons/react": "^2.2.0",
-    "@react-spring/web": "^10.0.3",
-    "@reduxjs/toolkit": "^2.11.0",
     "@tailwindcss/vite": "^4.1.17",
-    "@tanstack/react-query": "^5.90.11",
     "axios": "^1.13.2",
-    "framer-motion": "^12.23.25",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-icons": "^5.5.0",
-    "react-redux": "^9.2.0",
     "react-router-dom": "^7.10.0",
+    "recharts": "^2.15.4",
     "tailwindcss": "^4.1.17",
     "zustand": "^5.0.9"
   },
@@ -31,6 +25,7 @@
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
+    "@types/recharts": "^1.8.29",
     "@vitejs/plugin-react": "^5.1.1",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
